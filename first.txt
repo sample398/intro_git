@@ -1,3 +1,6 @@
 1.gitの練習
 
 2.基本的ワークフローを学ぶ
+
+3.・git add
+　　・git commit
